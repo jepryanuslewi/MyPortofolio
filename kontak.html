@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak — Jepryanus Lewi</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/kontak.css">
+  <script defer src="js/global.js"></script>
+  <script defer src="js/kontak.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Jepryanus<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="proyek.html">Proyek</a>
+        <a href="keahlian.html">Keahlian</a>
+        <a href="kontak.html" class="active">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Ganti Tema">🌙</button>
+        <button id="menuToggle" class="icon-btn menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-section">
+    <h1 class="page-title">Hubungi Saya</h1>
+    <p class="page-subtitle">Punya ide proyek atau ingin berkolaborasi? Kirim pesan langsung melalui formulir di bawah.</p>
+
+    <div class="contact-grid">
+      <div class="card contact-info">
+        <h2>Informasi Kontak</h2>
+        <div class="info-item">
+          <strong>Email</strong>
+          <div class="email-row">
+            <span id="emailText">jepryanuslewi@gmail.com</span>
+            <button type="button" id="copyEmailBtn" class="btn-small">Salin</button>
+          </div>
+        </div>
+        <div class="info-item">
+         <strong>WhatsApp</strong>
+          <div class="wa-row">
+            <span id="waText">085754898034</span>
+            <button type="button" id="copyWaBtn" class="btn-small">Salin</button>
+          </div>
+        </div>
+        <div class="info-item">
+          <strong>Lokasi</strong>
+          <p>Pontianak, Kalimantan Barat, Indonesia</p>
+        </div>
+        <div class="info-item">
+          <strong>Media Sosial</strong>
+          <div class="social-links">
+            <a href="https://github.com/jepryanuslewi" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/jepryanuslewi" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="card contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Nama Lengkap</label>
+          <input type="text" id="name" placeholder="Masukkan nama Anda" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Alamat Email</label>
+          <input type="email" id="email" placeholder="nama@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Pesan</label>
+          <textarea id="message" rows="5" placeholder="Ceritakan tentang proyek Anda..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Jepryanus Lewi. Dibuat dengan HTML, CSS, & JavaScript.</p>
+    </div>
+  </footer>
+  <div id="toast" class="toast"></div>
+</body>
+</html>

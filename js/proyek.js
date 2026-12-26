@@ -3,8 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
       title: "Sudoku Solver With DFS Algorithm",
       category: "Web App",
-      shortDesc:
-        "Aplikasi penyelesaian Sudoku menggunakan algoritma DFS.",
+      shortDesc: "Aplikasi penyelesaian Sudoku menggunakan algoritma DFS.",
       fullDesc:
         "Aplikasi ini dirancang untuk membantu pengguna menyelesaikan puzzle Sudoku dengan algoritma Depth-First Search (DFS).",
       tech: ["React + Vite", "JavaScript", "CSS"],
@@ -22,7 +21,27 @@ document.addEventListener("DOMContentLoaded", () => {
       fullDesc:
         "Aplikasi manajemen transaksi penyewaan konsol PlayStation sekaligus pemesanan menu kafe berbasis lokal.",
       tech: ["Flutter", "LocalStorage", "Dart"],
-      images: ["images/mobile/proyek1/login.webp", "images/mobile/proyek1/home.webp", "images/mobile/proyek1/dashboard.webp"],
+      images: [
+        "images/mobile/proyek1/login.webp",
+        "images/mobile/proyek1/home.webp",
+        "images/mobile/proyek1/dashboard.webp",
+      ],
+      link: "https://example.com",
+    },
+    {
+      title: "Aplikasi Kasir POS.",
+      category: "Mobile",
+      shortDesc:
+        "Mencatat transaksi penjualan dan manajemen riwayat penjualan.",
+      fullDesc:
+        "Aplikasi pencatatan transaksi penjualan dan manajemen riwayat penjualan secara online.",
+      tech: ["Flutter", "firebase", "Dart"],
+      images: [
+        "images/mobile/proyek2/Pos1.webp",
+        "images/mobile/proyek2/Pos2.webp",
+        "images/mobile/proyek2/Pos3.webp",
+        "images/mobile/proyek2/Pos4.webp",
+      ],
       link: "https://example.com",
     },
   ];

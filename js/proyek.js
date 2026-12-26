@@ -11,7 +11,6 @@ document.addEventListener("DOMContentLoaded", () => {
         "images/web/proyek1/sudoku.webp",
         "images/web/proyek1/easysolver.webp",
       ],
-      link: "https://example.com",
     },
     {
       title: "Aplikasi Rental Ps + Cafe.",
@@ -26,7 +25,6 @@ document.addEventListener("DOMContentLoaded", () => {
         "images/mobile/proyek1/home.webp",
         "images/mobile/proyek1/dashboard.webp",
       ],
-      link: "https://example.com",
     },
     {
       title: "Aplikasi Kasir POS.",
@@ -42,7 +40,6 @@ document.addEventListener("DOMContentLoaded", () => {
         "images/mobile/proyek2/Pos3.webp",
         "images/mobile/proyek2/Pos4.webp",
       ],
-      link: "https://example.com",
     },
   ];
 
